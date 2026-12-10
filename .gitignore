@@ -1,0 +1,15 @@
+*.bin
+@"
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vscode/
+.idea/
+*.sln
+*.pdb
+Platforms/
+Windows/
+"@ | Set-Content .gitignore -Encoding UTF8
